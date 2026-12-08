@@ -140,6 +140,13 @@ This fires exactly once per object crossing.
 - MOG2 requires ~50 frames to stabilize at the start of the video
 - Tracks only the largest contour — smaller objects behind a larger one may be missed
 
+## 🔮 Future Improvements
+
+- Replace background subtraction with YOLOv8 for more robust detection
+- Add multi-object tracking (ByteTrack) to handle overlapping packages
+- Deploy as a FastAPI endpoint with live camera feed
+- Add direction detection (left→right vs right→left)
+
 ---
 
 
