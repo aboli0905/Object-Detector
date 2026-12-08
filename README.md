@@ -1,4 +1,4 @@
-# 🏭 Industrial Object Counter
+# Object-Detector
 
 Real-time industrial object counter using background subtraction and blob detection with OpenCV
 
@@ -142,22 +142,5 @@ This fires exactly once per object crossing.
 
 ---
 
-## 📚 What I Learned
 
-See [LEARNING.md](LEARNING.md)
-
----
-
-## 🔮 Future Improvements
-
-- Replace background subtraction with YOLOv8 for more robust detection
-- Add multi-object tracking (ByteTrack) to handle overlapping packages
-- Deploy as a FastAPI endpoint with live camera feed
-- Add direction detection (left→right vs right→left)
-
----
-
-## 👤 Author
-
-**Samy** — [GitHub](https://github.com/samy1406) | [YouTube](#)
 
